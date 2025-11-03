@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-65zhv07h1rv5j$tgx19cie1d0^yfv&)$b78-5*ueys0buq79!#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['email-spam-detection-uuhc.onrender.com', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['email-spam-detection1-rz27.onrender.com', 'localhost', '127.0.0.1']
 
 
 # Application definition

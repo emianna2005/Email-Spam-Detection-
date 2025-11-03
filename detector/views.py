@@ -1,6 +1,7 @@
 from django.shortcuts import render
 
 # Create your views here.
+import os
 import pandas as pd #to handle dataset
 
 from sklearn.feature_extraction.text import CountVectorizer #convert text to numeric data
@@ -13,7 +14,10 @@ from sklearn.metrics import accuracy_score
 
 from .forms import MEssageForm
 
-dataset =pd.read_csv('C:/Users/emili/Downloads/emails.csv')
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))  # detector folder path
+dataset_path = os.path.join(BASE_DIR, 'emails.csv')
+
+dataset =pd.read_csv(dataset_path)
 
 vectorizer = CountVectorizer()
 x=vectorizer.fit_transform(dataset['text'])
